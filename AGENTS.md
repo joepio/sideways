@@ -3,7 +3,7 @@
 A realistic gravel rally game for Splitscreen Club, in Godot 4.5 (Forward+, Jolt
 physics). Up to four players drive the same stage at once in split screen.
 The Splitscreen Club game playbook is the general guide:
-https://gamenight.ontola.io/docs/playbook
+https://splitscreen.club/docs/playbook
 
 ## Where things are
 
