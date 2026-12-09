@@ -22,13 +22,14 @@ const ENV_OVERLAY_URL := "GAMENIGHT_OVERLAY_URL"
 const ENV_TOKEN := "GAMENIGHT_TOKEN"
 const DEFAULT_ADDR := "127.0.0.1:7912"
 const DEFAULT_WEB_PORT := 7913
-const GODOT_SDK_VERSION := 7
+const GODOT_SDK_VERSION := 8
 const PROTOCOL_VERSION := 1
 
 ## Message "type" tags, both directions.
 const MSG_ACTION_TRIGGERED := "action_triggered"
 const MSG_APPLY_UPDATE := "apply_update"
 const MSG_ASSIGN_SEAT := "assign_seat"
+const MSG_BACK_MENU := "back_menu"
 const MSG_BIND_CONTROLLER := "bind_controller"
 const MSG_CLOSE_OVERLAY := "close_overlay"
 const MSG_COMMAND_RESULT := "command_result"
@@ -68,6 +69,7 @@ const MSG_PLAYER_STORE_DRIVES := "player_store_drives"
 const MSG_PLAYERS_UPDATED := "players_updated"
 const MSG_PLAYTESTS := "playtests"
 const MSG_PREPARE := "prepare"
+const MSG_PREVIOUS := "previous"
 const MSG_PROGRESS := "progress"
 const MSG_QUEUE_GAME := "queue_game"
 const MSG_QUEUE_NEXT := "queue_next"
@@ -111,6 +113,18 @@ const ACTIVITY_KIND_PROFILE := "profile"
 const ACTIVITY_KIND_ROUND := "round"
 const ACTIVITY_KIND_ACTION := "action"
 const ACTIVITY_KIND_GAME := "game"
+
+## BackChordAction
+const BACK_CHORD_ACTION_NEXT := "next"
+const BACK_CHORD_ACTION_PREVIOUS := "previous"
+const BACK_CHORD_ACTION_LEAVE := "leave"
+const BACK_CHORD_ACTION_REPORT_BUG := "report_bug"
+
+## BackChordButton
+const BACK_CHORD_BUTTON_RB := "rb"
+const BACK_CHORD_BUTTON_LB := "lb"
+const BACK_CHORD_BUTTON_B := "b"
+const BACK_CHORD_BUTTON_Y := "y"
 
 ## GameIssueKind
 const GAME_ISSUE_KIND_CLOSED := "closed"
